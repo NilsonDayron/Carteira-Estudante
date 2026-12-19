@@ -1,6 +1,6 @@
-# Carteira Estudante — Campus Aurora
+# Carteira Estudante — Universo
 
-Protótipo educacional com instituição e perfis fictícios. **DEMONSTRAÇÃO — SEM VALIDADE.**
+Demonstração do aplicativo estudantil Universo. **DEMONSTRAÇÃO — SEM VALIDADE.**
 
 Código e instruções na pasta [Carteira Estudante](Carteira%20Estudante/README.md).
 
