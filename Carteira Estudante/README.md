@@ -1,6 +1,6 @@
-# Carteira Estudante — Campus Aurora
+# Carteira Estudante — Universo
 
-Protótipo educacional responsivo para competição, com instituição e perfis fictícios. Todas as telas indicam **DEMONSTRAÇÃO — SEM VALIDADE**. Sem relação com instituições reais. O cartão não comprova matrícula nem direito a meia-entrada.
+Protótipo responsivo para apresentação do aplicativo Universo. As telas mantêm o aviso **DEMONSTRAÇÃO — SEM VALIDADE**. O cartão não comprova matrícula nem direito a meia-entrada.
 
 ## Executar
 
@@ -10,14 +10,14 @@ Não exige dependências ou etapa de build. Nesta pasta, execute `python3 -m htt
 
 | Usuário | Senha | Perfil |
 | --- | --- | --- |
-| Nivian | nivian | Psicologia · DEMO-001 |
+| Nivian | nivian | Biomedicina · 600419210 |
 | Nice | nice | Biomedicina · DEMO-002 |
 
 Os acessos são simulados no navegador e estão no código público: **não oferecem autenticação segura e não devem proteger dados reais**. Somente o nome de usuário pode ser lembrado no localStorage. A senha não é gravada. A sessão de demonstração usa sessionStorage.
 
 ## Telas e comportamento
 
-Login com exibição da senha e validação, início, menu lateral acessível, troca de perfil, cartão fictício, compartilhamento e avisos das áreas simuladas. O campo de código é explicitamente demonstrativo e não valida documentos. Não usa CPF, RG, nascimento ou endereço reais.
+Login com exibição da senha e validação, início, menu lateral acessível, troca de perfil, cartão fictício, compartilhamento e avisos das áreas simuladas. O campo de código é explicitamente demonstrativo e não valida documentos. O perfil Nivian exibe os dados fornecidos para a apresentação. O campo RG foi removido.
 
 ## Celulares
 
