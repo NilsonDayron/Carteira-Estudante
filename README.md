@@ -4,8 +4,8 @@ Protótipo educacional com instituição e perfis fictícios. **DEMONSTRAÇÃO �
 
 Código e instruções na pasta [Carteira Estudante](Carteira%20Estudante/README.md).
 
-Site: https://carteira-estudante-demo.vercel.app
+Site: https://carteira-estudante-nu.vercel.app
 
 Acessos públicos de teste: Nivian / nivian e Nice / nice.
 
-Vercel: framework Other, Root Directory `Carteira Estudante`, sem build e sem instalação.
+Vercel: projeto `carteira-estudante` conectado a este repositório. Alterações na branch `main` são publicadas automaticamente. Framework Other, Root Directory `Carteira Estudante`, sem build e sem instalação.
