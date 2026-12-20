@@ -2,7 +2,7 @@
 // Local demonstration only. These public test accounts are not real authentication.
 const accounts = {
   Nivian: {photo:'assets/nivian-profile.svg',password:'nivian',name:'Nivian Daiane Morais da Paz',registration:'600419210',course:'Biomedicina',status:'Matrícula ativa',cpf:'136.881.257-03',birthDate:'07/06/1988',validUntil:'12/29',address:'Av Heitor Beltrao 152 Tijuca Apt C04'},
-  Nice: {photo:'assets/nice-profile.svg',password:'nice',name:'Nice',registration:'DEMO-002',course:'Biomedicina'}
+  Nice: {photo:'assets/nice-profile.svg',password:'nice',name:'Valdenice Moraes da Paz',registration:'600406010',course:'Biomedicina',status:'Matrícula ativa',cpf:'884.688.522-87',birthDate:'20/03/1969',validUntil:'12/29',address:'Não informado'}
 };
 const paths={menu:'M4 7h16M4 14h10',bell:'M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4',user:'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 22v-2a8 8 0 0 1 16 0v2',lock:'M7 10V6a5 5 0 0 1 10 0v4M5 10h14v12H5zM12 14v4',eye:'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM15 12a3 3 0 1 0-6 0 3 3 0 0 0 6 0',back:'M20 12H4m6-6-6 6 6 6',home:'m2 11 10-9 10 9M5 9v13h5v-7h4v7h5V9',card:'M3 3h18v18H3zM8 8h2m5 0h2M7 15h10M7 18h6',book:'M3 4h8l1 2 1-2h8v16h-8l-1 2-1-2H3zM12 6v14',chat:'M3 3h18v14H9l-6 5zM7 8h10M7 12h8',file:'M5 2h9l5 5v15H5zM14 2v6h5M8 13h8M8 17h6',money:'M12 1v22M18 5H9a4 4 0 0 0 0 8h6a4 4 0 0 1 0 8H5',exit:'M9 3H3v18h6M8 12h14m-5-5 5 5-5 5'};
 const icon=n=>`<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[n]||paths.file}"/></svg>`;
